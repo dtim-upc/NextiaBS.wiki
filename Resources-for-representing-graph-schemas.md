@@ -16,9 +16,9 @@ When generating a graph-based schema for a data source. We created a resource of
 | nextiads:id          | Data property | all          | The id for a data source, e.g., for a data source `x_2015.json`, you can provide an id such as `2015` | yes, v.0.1  |
 | nextiads:wrapper     | Data property | all          | SQL wrapper to retrieve the content from the data source                                              | yes, v.0.1  |
 | nextiads:path        | Data property | JSON, CSV    | The location of the data source. It is mandatory for `CSV` and `JSON` generated schema graphs         | yes, v.0.1  |
-| nextiads:description | Data property | all          | A description for the data source                                                                     | pending     |
-| nextiads:hasFileSize | Data property | JSON, CSV    | The size of the data source file                                                                      | pending     |
-| nextiads:hasFileName | Data property | JSON, CSV    | The file name of the data source                                                                      | pending     |
+| nextiads:description | Data property | all          | A description for the data source                                                                     | -     |
+| nextiads:hasFileSize | Data property | JSON, CSV    | The size of the data source file                                                                      | -     |
+| nextiads:hasFileName | Data property | JSON, CSV    | The file name of the data source                                                                      | -     |
 
 
 ## Representing elements of the data source
